@@ -403,8 +403,7 @@ h3 {
 }
 .tile img[src$=".svg"] {
   object-fit: contain;
-  padding: 11px;
-  background: #F4F6F2;
+  padding: 7px;
 }
 
 .tile--ph {
