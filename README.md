@@ -1,8 +1,12 @@
 # موقع مازن أحمد
 
-موقع بورتفوليو بسيط: HTML وCSS وJavaScript بس، من غير أي مكتبات، ومستضاف مجانًا على GitHub Pages.
+موقع بورتفوليو بسيط: HTML وCSS وJavaScript بس، من غير أي مكتبات، ومستضاف مجانًا على Cloudflare Pages.
 
-الرابط: **https://mmmk81667-byte.github.io/portfolio/**
+الرابط: **https://mazen-portfolio-akq.pages.dev/**
+
+نسخة تانية على GitHub Pages: https://mmmk81667-byte.github.io/portfolio/
+
+المصدر على GitHub: https://github.com/mmmk81667-byte/portfolio — أي تعديل يترفع على `main` بيتنشر لوحده على Cloudflare.
 
 ---
 
