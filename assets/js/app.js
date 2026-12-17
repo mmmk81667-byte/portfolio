@@ -54,9 +54,10 @@
     var el = document.createElement('article');
     el.className = 'card reveal';
 
+    var initial = (field(item, 'name', lang) || '?').trim().charAt(0);
     var icon = item.icon
       ? '<img src="' + esc(item.icon) + '" alt="" loading="lazy" decoding="async">'
-      : '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="4.5" width="15" height="15" rx="4.5"></rect><path d="M12 9.5v5M9.5 12h5"></path></svg>';
+      : '<span aria-hidden="true">' + esc(initial) + '</span>';
 
     var badges = (item.platforms || []).map(function (key) {
       var label = PLATFORM[key] ? PLATFORM[key][lang] : key;
@@ -67,18 +68,20 @@
     }
 
     var foot = item.link
-      ? '<a class="card__link" href="' + esc(item.link) + '" target="_blank" rel="noopener">' +
-          '<span>' + esc(field(item, 'link', lang) || TEXT.open[lang]) + '</span>' +
-          '<span class="arrow" aria-hidden="true">&#8599;</span>' +
-        '</a>'
-      : '<span class="card__none">' + esc(TEXT.none[lang]) + '</span>';
+      ? '<div class="card__foot">' +
+          '<a class="card__link" href="' + esc(item.link) + '" target="_blank" rel="noopener">' +
+            '<span>' + esc(field(item, 'link', lang) || TEXT.open[lang]) + '</span>' +
+            '<span class="arrow" aria-hidden="true">&#8599;</span>' +
+          '</a>' +
+        '</div>'
+      : '';
 
     el.innerHTML =
-      '<div class="tile' + (item.icon ? '' : ' tile--ph') + '">' + icon + '</div>' +
+      '<div class="tile' + (item.icon ? '' : ' tile--mono') + '">' + icon + '</div>' +
       '<h3>' + esc(field(item, 'name', lang)) + '</h3>' +
       '<p>' + esc(field(item, 'line', lang)) + '</p>' +
       '<div class="badges">' + badges + '</div>' +
-      '<div class="card__foot">' + foot + '</div>';
+      foot;
 
     return el;
   }
