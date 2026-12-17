@@ -218,6 +218,8 @@ a { color: inherit; text-decoration: none; }
   color: var(--text);
   letter-spacing: -.005em;
 }
+.hero__proof > span { white-space: nowrap; }
+.hero__proof .sep { color: var(--muted-2); margin: 0 4px; }
 
 .hero__lead {
   max-width: 54ch;
