@@ -47,6 +47,18 @@ window.PROJECTS = [
     link_ar: 'زيارة المنصة',
     link_en: 'Visit the platform'
   },
+  {
+    group: 'work',
+    name_ar: 'منصة الفارس في الرياضيات',
+    name_en: 'Al-Faris maths platform',
+    line_ar: 'منصة تعليمية لمستر وليد بركات: شرح مرتب درس ورا درس، مذكرات PDF، امتحانات بكود بتصحيح فوري، وتصحيح المقالي بإيد المستر.',
+    line_en: 'A learning platform for maths teacher Mr Walid Barakat: ordered lessons, PDF notes, exams with entry codes and instant marking, and written answers marked by the teacher himself.',
+    icon: 'assets/icons/faris.png',
+    platforms: ['web'],
+    link: 'https://faris-math.pages.dev/',
+    link_ar: 'زيارة المنصة',
+    link_en: 'Visit the platform'
+  },
 
   /* ----------------------------- التطبيقات ----------------------------- */
   {
