@@ -384,6 +384,7 @@ h3 {
   grid-template-columns: 1fr;
 }
 @media (min-width: 600px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 980px) { #work-grid { grid-template-columns: repeat(3, 1fr); } }
 
 .card {
   display: flex;
